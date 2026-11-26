@@ -1,0 +1,70 @@
+{
+  "source": "https://copernicus-dem-30m.s3.eu-central-1.amazonaws.com/Copernicus_DSM_COG_10_N29_00_E106_00_DEM/Copernicus_DSM_COG_10_N29_00_E106_00_DEM.tif",
+  "sourceSha256": "8a1e2071e60ae75f0ffeb5f43fd01c4d1eaa69182c2bff0a36bf215c180d0e11",
+  "attribution": "Terrain produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. Contains modified Copernicus Sentinel data 2024.",
+  "bounds": {
+    "west": 106.318,
+    "south": 29.763,
+    "east": 106.401,
+    "north": 29.819
+  },
+  "shape": [
+    300,
+    203
+  ],
+  "range": [
+    185.5,
+    946.9908151274847
+  ],
+  "geographicCrs": "EPSG:4326",
+  "verticalDatum": "EGM2008",
+  "grid": "north-up; WGS84 PixelIsPoint; endpoints match scene bounds",
+  "sourceSpacingDegrees": [
+    0.0002777777777777778,
+    0.0002777777777777778
+  ],
+  "outputSpacingMetres": [
+    26.83976225826498,
+    30.73039580338723
+  ],
+  "elevationFormat": "Float32 LE, row-major NW first; metres",
+  "normalNorthConvention": "Three.js world x=east y=up z=south",
+  "slopeHorizonChannels": [
+    "0.5+0.5*normal.x",
+    "0.5+0.5*normal.z",
+    "16-direction approximate sky-view factor",
+    "0.25+0.75*horizonElevation/(pi/2) toward scene moon [-560,420,270]"
+  ],
+  "horizonReachMetres": [
+    30,
+    60,
+    90,
+    120,
+    180,
+    240,
+    330,
+    450,
+    600,
+    800,
+    1050,
+    1350,
+    1650,
+    2050
+  ],
+  "moonElevationDeg": 34.04203634013393,
+  "skyViewRange": [
+    0.7613702457423008,
+    1.0
+  ],
+  "castShadowPixelPct": 1.7569786535303777,
+  "assets": {
+    "beibei-slope-horizon.png": {
+      "bytes": 140482,
+      "sha256": "c89ffed223a4a504ad29391d5deb8af3353b51edf6059fcd8a4a07068da262c9"
+    },
+    "beibei-native.f32": {
+      "bytes": 243600,
+      "sha256": "be1d1524ca22b3a3b81da3d6de14bddc2c89aab0e8b18ff1ef669ba20c43206d"
+    }
+  }
+}

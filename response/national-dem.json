@@ -1,0 +1,14 @@
+{
+  "source": "NOAA NCEI ETOPO 2022 v1 60s, 16-cell subsample",
+  "sourceUrl": "https://oceanwatch.pifsc.noaa.gov/erddap/griddap/ETOPO_2022_v1_60s.csv?z%5B(5):16:(60)%5D%5B(60):16:(150)%5D",
+  "extent": [
+    -0.43607467307742354,
+    -0.3357176266226086,
+    0.3704960368518717,
+    0.3506753216870714
+  ],
+  "columns": 209,
+  "rows": 177,
+  "unit": "m",
+  "rowOrder": "north to south"
+}
